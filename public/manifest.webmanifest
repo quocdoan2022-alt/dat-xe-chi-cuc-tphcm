@@ -1,0 +1,18 @@
+{
+  "name": "Ứng dụng đặt xe Chi Cục Chăn Nuôi và Thú y TPHCM",
+  "short_name": "Đặt Xe CN-TY TPHCM",
+  "description": "Ứng dụng đặt xe công tác, phê duyệt, điều phối đội xe và nhật ký tài xế nội bộ trên điện thoại và máy tính bảng.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#0f4c81",
+  "orientation": "any",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
